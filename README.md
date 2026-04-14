@@ -1,17 +1,5 @@
-### Hi there 👋, I'm StoneSet!
+### Hi there 👋, I'm stoneset !
 
-I'm an electronics and technology hobbyist. I enjoy spending my time on projects like [DLRaudio](https://dlr-audio.com) and [Thingmill](https://thingmill.fr)—and sometimes on fun, quirky ones too! 😄
+Engineering student at ENSSAT, currently doing my final-year internship at the National Institute of Informatics (Tokyo) - working on speech prediction for active noise control.
 
-🔭 **Current Work:**  
-I’m a telecom engineer at Orange Business, still collaborating with [@lefuturiste](https://github.com/lefuturiste/) on projects at @Thingmill.
-
-🎶 **Other Passions:**  
-I'm also passionate about acoustics and metrology, and I run a website called [dlr-audio.com](https://dlr-audio.com), where I share speaker/headphone tests, and technical insights related to HiFi audio.
-
----
-
-💬 **Socials:** [_StoneSet on Twitter](https://twitter.com/_StoneSet)
-
-📫 **Contact:** [contact@stoneset.fr](mailto:contact@stoneset.fr)
-
-...and voilà! 🍷
+I build things with @lefuturiste at [Thingmill](https://thingmill.fr), and make some analysis of speakers & headphones over at [dlr-audio.com](https://dlr-audio.com).
